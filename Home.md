@@ -45,9 +45,7 @@ Welcome to the scriptFluorite5 wiki!
 
     Message ::= Text ( '\' Formula '\' Text )*
 
-ここでTextは`\`の現れない任意の文字列[^2]であり、Formulaは任意の数式を表す。
-
-[^2]: 本文中に`\`を含められない問題
+ここでTextは`\`の現れない任意の文字列（_本文中に`\`を含められない問題_）であり、Formulaは任意の数式を表す。
 
 ## 演算子部
 
@@ -83,11 +81,9 @@ Welcome to the scriptFluorite5 wiki!
 ここで、Numberは任意の整数である。
 
 `2d6`や`2d`といった構文はこれにあたり、前の値をCount・後の値をFacesと呼ぶ。
-Countを省略することはできない[^1]。
+Countを省略することはできない（_識別子と競合するため_）。
 
 Countは簡単に上限を設定できるAPIを持つ。
-
-[^1]: 識別子と競合するため。
 
 ### 括弧
 
