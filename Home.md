@@ -1,8 +1,8 @@
 Welcome to the scriptFluorite5 wiki!
 
-# ライトユーザー向け解説
+[[より詳細な文法はこちら|Advanced]]
 
-***
+# 入門用解説
 
 ## ダイスのための最低限の文法
 
@@ -32,9 +32,3 @@ Welcome to the scriptFluorite5 wiki!
 四則演算や括弧の演算が可能。
 
     \1+2\　\10*(1+2)\　\4*5\　\(8+2d)*140\
-
-***
-
-# 高度な文法
-
-[[Advanced]]
