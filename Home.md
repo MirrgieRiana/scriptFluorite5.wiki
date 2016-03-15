@@ -1,6 +1,9 @@
-Welcome to the scriptFluorite5 wiki!
+
+# [[https://raw.githubusercontent.com/MirrgieRiana/scriptFluorite5/master/icon.png | height = 32px]] Fluorite5 Wiki
 
 [[より詳細な文法はこちら|Advanced]]
+
+----
 
 # 入門用解説
 
