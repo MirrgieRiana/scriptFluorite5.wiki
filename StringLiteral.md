@@ -20,5 +20,5 @@
 
 - `"<title>$($a+ " - " + $b)</title>"` = `"<title>" + $a + " _ " + $b + "</title>"`
 - `"<title>${"♪"}</title>"` = `"<title>" + $"♪" + "</title>"`
-- `"<title>$1</title>"` = `"<title>" + $1+ "</title>"`
-- `"<title>$title</title>"` = `"<title>" + $title+ "</title>"`
+- `"<title>$1</title>"` = `"<title>" + $1 + "</title>"`
+- `"<title>$title</title>"` = `"<title>" + $title + "</title>"`
