@@ -1,0 +1,21 @@
+## 概要
+
+ステートメントを利用することにより、以下のような構文が利用可能となる。
+
+- 列挙　`/li a b c d e 40 50 67` = `a, b, c, d, e, 40, 50, 67`
+- コマンド的利用　`/me tried to swim in lava`
+- 制御　`/break` `/return`
+- 変数宣言 `/var ($a : Integer = 45), $b, $c`
+- 制御構文
+  - `/if ($a) {b} else {c}`
+  - `/for (/var $i = 0; $i < 10; $i++;) {operations}`
+  - `/try {operations} catch (e : Exception) {operations}`
+- メンバ定義
+  - `/function A(arg) { /return $arg + 1; }`
+  - `/class A extends B implements C, D { declarations }`
+  - `/class A extends B implements C, D { declarations }`
+
+## 文法
+
+ステートメントは`/`の次に1個以上の**ステートメント要素**が並んだものである
+ステートメント要素は、カンマで区切られた1個以上の因子が並んだものである。
