@@ -1,6 +1,2 @@
 - [[Home]]
   - [[高度な文法|Advanced]]
-    - [[メッセージ|Message]]
-    - [[演算子|Operator]]
-    - [[因子|Factor]]
-    - [[コメントと空白|Comments]]
