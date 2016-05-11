@@ -23,16 +23,15 @@
 なお、ステートメントは終了位置を定義しないため、
 文として利用する場合は次のように`;`を用いて終了を示さなければパースに混乱が生じる危険がある。
 
-    /if ($condition) {
-        operation();
-    } else {
-        operation2();
-    };
-
     /class A extends B implements C, D
     {
         /function public static final sin(arg : Number)
         {
+            /if ($condition) {
+                operation();
+            } else {
+                operation2();
+            };
             /return Math::sin($arg);
         };
     };
