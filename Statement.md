@@ -10,6 +10,7 @@
 - 変数宣言 `/var ($a : Integer = 45), $b, $c`
 - 制御構文
   - `/if ($a) {b} else {c}`
+  - `/if ($a) {b} else /if ($c) {d} else {e}`
   - `/for (/var $i = 0; $i < 10; $i++) {operations}`
   - `/try {operations} catch (e : Exception) {operations}`
   - `/synchronized (lock) {operations}`
@@ -19,8 +20,32 @@
   - `/class A extends B implements C, D { declarations }`
   - `/class A extends B implements C, D { declarations }`
 
+なお、ステートメントは終了位置を定義しないため、
+文として利用する場合は次のように`;`を用いて終了を示さなければパースに混乱が生じる危険がある。
+
+    /if ($condition) {
+        operation();
+    } else {
+        operation2();
+    };
+
+    /class A extends B implements C, D
+    {
+        /function public static final sin(arg : Number)
+        {
+            /return Math::sin($arg);
+        };
+    };
+
+これは丁度、C言語の構造体の文法と類似している。
+
+    /struct Human {
+        /var age;
+        /var length;
+    };
+
 ## 文法
 
 - ステートメントは`/`の次に1個以上の**ステートメント要素**が並んだものである
-- ステートメント要素は、カンマで区切られた1個以上のステートメント因子が並んだものである。
+- ステートメント要素は、カンマで区切られた1個以上の**ステートメント因子**が並んだもの、もしくはステートメントである。
 - ステートメント因子は、変数参照およびアクセス演算子が許可された因子である。
