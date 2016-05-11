@@ -10,7 +10,12 @@ Fluorite5の文法は、なるべく特定のVMに依存しないように定義
 
 - [[メッセージ|Message]]
 - [[演算子|Operator]]
+  - ↑低結合優先度
+  - ステートメント/右括弧 層
+    - [[ステートメント|Statement]]: `/if (true) {1} else {2};`
+    - [[右括弧・アクセス演算子|Rightbrackets]]: `data[5]::value.sin()`
   - [[変数参照|Variable]]: `$i`, `$("var" + $i)`
+  - ↓高結合優先度
 - 因子（Factor）
   - [[括弧|Brackets]]: `(formula)`, `[array]`
   - [[合成語（コンポジット）|Composite]]: `2d`, `5.03i`
