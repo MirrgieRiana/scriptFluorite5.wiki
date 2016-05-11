@@ -8,14 +8,15 @@
 演算子やリテラルの種類は**辞書名**や**リテラル名**としてVMに渡される。
 Fluorite5の文法は、なるべく特定のVMに依存しないように定義される。
 
-- [[メッセージ部|Message]]
-- [[演算子部|Operator]]
-- [[因子部|Factor]]
-  - [[括弧|Brackets]]
-  - [[合成語（コンポジット）|Composite]]
-  - [[数値リテラル|NumberLiteral]]
-  - [[文字列リテラル|StringLiteral]]
-  - [[ヒアドキュメント|HereDocument]]
+- [[メッセージ|Message]]
+- [[演算子|Operator]]
+  - [[変数参照|Variable]]: `$i`, `$("var" + $i)`
+- 因子（Factor）
+  - [[括弧|Brackets]]: `(formula)`, `[array]`
+  - [[合成語（コンポジット）|Composite]]: `2d`, `5.03i`
+  - [[数値リテラル|NumberLiteral]]: `100`, `6.02E+23`
+  - [[文字列リテラル|StringLiteral]]: `"result=$result"`, `'text'`
+  - [[ヒアドキュメント|HereDocument]]: `%{text}`, `%color(red){text}`
 - [[コメント・空白・文字|Characters and Comments]]
 
 ## VM
