@@ -10,8 +10,10 @@
 - 変数宣言 `/var ($a : Integer = 45), $b, $c`
 - 制御構文
   - `/if ($a) {b} else {c}`
-  - `/for (/var $i = 0; $i < 10; $i++;) {operations}`
+  - `/for (/var $i = 0; $i < 10; $i++) {operations}`
   - `/try {operations} catch (e : Exception) {operations}`
+  - `/synchronized (lock) {operations}`
+  - `/switch (value) case 5 {} case 6 {} case 7 {}`
 - メンバ定義
   - `/function A(arg) { /return $arg + 1; }`
   - `/class A extends B implements C, D { declarations }`
