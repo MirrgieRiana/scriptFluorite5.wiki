@@ -11,7 +11,7 @@ Fluorite5の文法は、なるべく特定のVMに依存しないように定義
 - [[メッセージ部|Message]]
 - [[演算子部|Operator]]
 - [[因子部|Factor]]
-- [[コメント・空白・文字|Comments]]
+- [[コメント・空白・文字|Characters and Comments]]
 
 ## VM
 
