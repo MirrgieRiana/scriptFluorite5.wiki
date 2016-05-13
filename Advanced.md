@@ -56,7 +56,6 @@ Fluorite5の文法は、なるべく特定のVMに依存しないように定義
     - マルチバイト演算子: `$a → {$a + 2}`, `A×B`, `P∪Q`, ```2 `sum` 4```
   - [[前置演算子|Left]]: `-$a`, `@a`, `&$a`, `*$a`, `√2`, ``` `sin` 3.14 ```
   - [[後置演算子|Rightbrackets]]: `data[5]::value.sin()`
-  - [[ステートメント|Statement]]: `/if (true) {1} else {2};`
   - [[変数参照|Variable]]: `$i`, `$("var" + $i)`
 - 因子（Factor）
   - [[括弧|Brackets]]: `(formula)`, `[array]`
@@ -64,6 +63,7 @@ Fluorite5の文法は、なるべく特定のVMに依存しないように定義
   - [[数値リテラル|NumberLiteral]]: `100`, `6.02E+23`
   - [[文字列リテラル|StringLiteral]]: `"result=$result"`, `'text'`
   - [[ヒアドキュメント|HereDocument]]: `%{text}`, `%color(red){text}`
+  - [[ステートメント|Statement]]: `/if (true) {1} else {2};` `/new Class(args)/.method();`
 - [[コメント・空白・文字|Characters and Comments]]
 
 ### 予約語
