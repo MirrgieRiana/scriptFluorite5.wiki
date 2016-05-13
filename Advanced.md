@@ -54,10 +54,9 @@ Fluorite5の文法は、なるべく特定のVMに依存しないように定義
     - 乗除算: `1 * 2 / 3 % 5`
     - べき乗: `10 ^ 4`, `2 ^ 0.5`
     - マルチバイト演算子: `$a → {$a + 2}`, `A×B`, `P∪Q`, ```2 `sum` 4```
-  - [[左単項演算子|Left]]: `-$a`, `@a`, `&$a`, `*$a`, `√2`, ``` `sin` 3.14 ```
-  - 右括弧層（同優先度）
-    - [[ステートメント|Statement]]: `/if (true) {1} else {2};`
-    - [[右括弧・アクセス演算子|Rightbrackets]]: `data[5]::value.sin()`
+  - [[前置演算子|Left]]: `-$a`, `@a`, `&$a`, `*$a`, `√2`, ``` `sin` 3.14 ```
+  - [[後置演算子|Rightbrackets]]: `data[5]::value.sin()`
+  - [[ステートメント|Statement]]: `/if (true) {1} else {2};`
   - [[変数参照|Variable]]: `$i`, `$("var" + $i)`
 - 因子（Factor）
   - [[括弧|Brackets]]: `(formula)`, `[array]`
