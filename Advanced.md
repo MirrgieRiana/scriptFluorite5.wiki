@@ -4,6 +4,8 @@
 
 ## 手軽なテスト実行
 
+次の手順でブラウザのみを利用して手軽に実行ができる。
+
 1. PEGJSの[[オンラインでコンパイルが出来るサイト|http://pegjs.org/online]]を開く
 1. [[Fluorite5のPRGJSコード|https://raw.githubusercontent.com/MirrgieRiana/scriptFluorite5/master/fluorite5.pegjs]]を開く
 1. 2で出てきたテキストをすべてコピーする
@@ -13,6 +15,13 @@
   - `Hello World!`でハローワールドが出力できる
   - 一旦文字列リテラルを挟む場合は、`\"Hello World!"\`のようにする
   - `\1~20-->($_%3?"":Buzz)+($_%5?"":Fizz)||$_\`でBuzzFizzが動作する
+
+## サンプルコード
+
+[[作ったテストケースを報告する場所|https://github.com/MirrgieRiana/scriptFluorite5/issues/41]]
+にあるうちのいくつかのコードは、実際に動かすことができる。
+ただし、文法改正が頻繁に行われているので、
+古いサンプルコードは動作しない可能性が高い。
 
 ## 文法定義
 
