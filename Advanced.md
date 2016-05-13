@@ -83,6 +83,7 @@ VMは、主に*構文木の各ノードやリテラル等において、辞書�
       - [[代入|SVMAssignment]]
     - [[文|SVMLine]]
     - [[演算子オーバーロード|SVMOperatorOverload]]
+    - [[特殊な演算子|SVMOperator]]
     - [[例外処理|SVMTry]]
     - [[制御構文|SVMControl]]
     - [[インポート|SVMImport]]
