@@ -60,6 +60,7 @@
 
 # Spec
 
-仮名表記：　フルオライト 5
-正式表記：　Fluorite 5
-表記ぶれ：　Fluorite Script 5, FluoriteScript, FluoriteScript5
+- 仮名表記：　フルオライト 5
+- 正式表記：　Fluorite5
+  - 別バージョンとの混同の可能性がなければFluorite単体でも可
+- 表記ぶれ：　Fluorite Script 5, FluoriteScript, FluoriteScript5
