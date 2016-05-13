@@ -57,10 +57,3 @@
                     添え字
 
 この例では、5・7・9・12のうちのどれかが等確率で選択される。
-
-# Spec
-
-- 仮名表記：　フルオライト 5
-- 正式表記：　Fluorite5
-  - 別バージョンとの混同の可能性がなければFluorite単体でも可
-- 表記ぶれ：　Fluorite Script 5, FluoriteScript, FluoriteScript5
