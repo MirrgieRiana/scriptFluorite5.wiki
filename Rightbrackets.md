@@ -7,7 +7,7 @@
 次の文法が定義されている。
 
 - `left(content)`
-- `left[content[`
+- `left[content]`
 - `left{content}`
 
 # アクセス演算子
@@ -16,3 +16,4 @@
 
 - `left.right`
 - `left::right`
+- `left#right`
