@@ -67,7 +67,7 @@ Fluorite5の文法は、なるべく特定のVMに依存しないように定義
   - [[ステートメント|Statement]]: `/if (true) {1} else {2};` `/new Class(args)/.method();`
 - [[コメント・空白・文字|Characters and Comments]]
 
-## トピック
+### トピック
 
 - [[ワード演算子|WordOperator]]: ```y `Math::atan2` x```
 
