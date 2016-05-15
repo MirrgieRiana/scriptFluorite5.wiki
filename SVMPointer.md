@@ -75,8 +75,8 @@ C言語と異なり、ポインタが表すのは変数のアドレスではな�
 $_operatorPlus = $context, $left, $right :> &(*$left = *$right); // +を代入として上書き
 $a = 10;
 $b = 20;
-$d = $a + $b
-;[$a, $b, $d]
+$d = $a + $b;
+$a
 \ = 20
 ```
 
