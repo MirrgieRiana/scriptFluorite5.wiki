@@ -1,7 +1,7 @@
 [[合成語|https://ja.wikipedia.org/wiki/%E5%90%88%E6%88%90%E8%AA%9E]]（compound word）は
 「2つ以上の形態素を組み合わせて作られた語」のこと。
 
-compositeとcompoundの違いは貼り合わせたか混ぜ合わせたからしいのでFluorite5ではCompositeとしておく。
+compositeとcompoundの違いは貼り合わせたか混ぜ合わせたからしいのでFluorite5ではComposite（コンポジット）としておく。
 
 ## 用途
 
