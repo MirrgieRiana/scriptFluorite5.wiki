@@ -1,9 +1,10 @@
-# Spec
+# 情報
 
 - 仮名表記：　フルオライト 5
 - 正式表記：　Fluorite5
   - 別バージョンとの混同の可能性がなければFluorite単体でも可
-- 表記ぶれ：　Fluorite Script 5, FluoriteScript, FluoriteScript5
+  - 一般名詞の蛍石やSW2種族のフロウライトと混同する場合は5を付ける
+- 表記ぶれ：　Fluorite Script 5, FluoriteScript 5, FluoriteScript5
 
 # 手軽に実行を試す
 
@@ -25,6 +26,10 @@
 にあるうちのいくつかのコードは、実際に動かすことができる。
 ただし、文法改正が頻繁に行われているので、
 古いサンプルコードは動作しない可能性が高い。
+
+# 更新履歴
+
+- [[5.7 -> 5.8 ~ Class Update ~|Update58]]
 
 # 高度な文法
 
