@@ -31,6 +31,7 @@
 
 - [[5.8 -> 5.9 ~ Core Update ~|Update59]]
 - [[5.7 -> 5.8 ~ Class Update ~|Update58]]
+- テンプレート[[5.? -> 5.? ~ ? Update ~|UpdateTemplate]]
 
 # 文法詳細
 
