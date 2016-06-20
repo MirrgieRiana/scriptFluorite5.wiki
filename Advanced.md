@@ -29,8 +29,8 @@
 
 # 更新履歴
 
-- [[5.7 -> 5.8 ~ Class Update ~|Update58]]
 - [[5.8 -> 5.9 ~ Core Update ~|Update59]]
+- [[5.7 -> 5.8 ~ Class Update ~|Update58]]
 
 # 文法詳細
 
