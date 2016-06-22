@@ -63,7 +63,7 @@ Fluorite5の文法は、なるべく特定のVMに依存しないように定義
     - べき乗: `10 ^ 4`, `2 ^ 0.5`
     - マルチバイト演算子: `$a → {$a + 2}`, `A×B`, `P∪Q`, ```2 `sum` 4```
   - [[前置演算子|Left]]: `-$a`, `@a`, `&$a`, `*$a`, `√2`, ``` `sin` 3.14 ``` `!false`
-  - [[後置演算子|Right]]: `data[5]::value.sin()` `$a--;`
+  - [[後置演算子|Right]]: `data[5]::value.sin()` `$a--;`　`a... : String`
   - [[スコープ解決演算子|Variable]]: `$i`, `$("var" + $i)`
 - 因子（Factor）
   - [[括弧|Brackets]]: `(formula)`, `[array]`
@@ -77,7 +77,7 @@ Fluorite5の文法は、なるべく特定のVMに依存しないように定義
 ### トピック
 
 - [[ワード演算子|WordOperator]]: ```y `Math::atan2` x```
-- [[マルチバイト演算子|MultibyteOperator]]: ```y `Math::atan2` x```
+- [[マルチバイト演算子|MultibyteOperator]]: `y ♨ x`
 
 ### 予約語
 
