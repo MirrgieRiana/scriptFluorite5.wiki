@@ -77,6 +77,7 @@ Fluorite5の文法は、なるべく特定のVMに依存しないように定義
 ### トピック
 
 - [[ワード演算子|WordOperator]]: ```y `Math::atan2` x```
+- [[マルチバイト演算子|MultibyteOperator]]: ```y `Math::atan2` x```
 
 ### 予約語
 
